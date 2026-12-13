@@ -9,7 +9,6 @@ executed-by:
   - Writer
   - Translator
   - Owner
-  - Partner
 supported-by:
   - Planner
 gate-approvers:
