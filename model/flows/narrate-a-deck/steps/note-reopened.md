@@ -11,6 +11,6 @@ lane: Owner
 
 ## Sends
 
-| Type | Entity | Owner |
-| --- | --- | --- |
-| step | Request arrived | Deliver a change |
+| Type | Entity | Owner | Message |
+| --- | --- | --- | --- |
+| step | Request arrived | Deliver a change | Note to change |
