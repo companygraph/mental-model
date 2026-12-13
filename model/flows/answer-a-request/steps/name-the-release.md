@@ -7,7 +7,7 @@ lane: Owner
 
 # Name the release
 
-> The Owner names the release the gap is aimed at only if one has been chosen, and otherwise says that it has not been, never promising a date that has not been chosen.
+> The Owner names the release the gap is aimed at only if one has been chosen, and otherwise says that it has not been, never promising a date that has not been chosen, and hands the gap to Delivery as a request.
 
 ## Leads to
 
@@ -21,3 +21,9 @@ lane: Owner
 | --- | --- |
 | Answer | reads |
 | Answer | writes |
+
+## Sends
+
+| Type | Entity | Owner |
+| --- | --- | --- |
+| step | Request arrived | Deliver a change |
