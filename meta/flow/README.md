@@ -71,7 +71,7 @@ What the tooling applies when it writes a flow as a BPMN 2.0 file, and, for what
 
 ## Where it departs from its sources
 
-1. **A gateway is not an element.** It is fields on the step before it, or `join` on the step after it.
+1. **A gateway is not an element.** It is fields on the step before it, or `join` on the step after it, and it decides nothing: the step before it is the work that finds the answer its question asks.
 2. **A sequence flow is a row.** It has no identity of its own, and its condition is words, not an expression.
 3. **A pool and its process are one thing.** A participant whose inside is not written is a flow without steps or a name.
 4. **A lane is a field on the step.** Lanes do not nest, and a lane with no step in it does not exist.
@@ -96,7 +96,7 @@ Each check reads a step's element through its kind, and each ships with the pack
 - A flow data object is named by at least one `## Data` row of its flow.
 - Where a flow that has steps realizes a phase, every `lane` that is a seat is one the phase names, as `owner` or `escalation-authority` or in `executed-by`, `supported-by` or `gate-approvers`, and every seat in `executed-by` is the lane of at least one step.
 - Where a flow that has steps realizes a phase, each row of the phase's `## What it produces` is the name of a flow data object that a step of the flow writes.
-- A step with more than one row in `## Leads to` carries `question` or `split` and never both; with `question`, every row carries a `When` and no two are alike, and without it no row carries one.
+- A step with more than one row in `## Leads to` carries `question` or `split` and never both; with `question`, every row carries a `When`, no two are alike and no two name the same step, and without it no row carries one.
 - `## Realizes` holds at most one row.
 
 What else a single page says is held by the grammar: `element`, `split`, `join`, `Access` and the `Type` of a `## Realizes` or `## Sends` row by R8, `kind`, `calls`, `realizes`, `features` and every row's reference by R4, and `lane` by R4 where it resolves.
