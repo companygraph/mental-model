@@ -4,7 +4,6 @@ source: Local
 owner: Owner
 executed-by:
   - Owner
-  - Partner
 supported-by:
   - Contributor
 gate-approvers:

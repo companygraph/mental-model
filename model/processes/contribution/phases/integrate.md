@@ -4,7 +4,6 @@ source: Local
 owner: Owner
 executed-by:
   - Owner
-  - Surveyor
 gate-approvers:
   - Owner
 escalation-authority: Owner
