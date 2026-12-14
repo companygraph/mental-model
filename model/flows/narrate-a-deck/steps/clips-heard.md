@@ -3,6 +3,7 @@ id: 01a26e12-b3ac-74f1-8345-5f214b835153
 source: Local
 kind: End
 lane: Owner
+outcome: success
 ---
 
 # Clips heard
