@@ -3,6 +3,7 @@ id: 01a26e07-e613-7e9b-b378-64ea72feee23
 source: Local
 kind: End
 lane: Visitor
+outcome: success
 ---
 
 # Answer read
