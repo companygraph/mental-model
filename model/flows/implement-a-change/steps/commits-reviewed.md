@@ -3,6 +3,7 @@ id: 01a26e72-5cb9-7f2d-b737-2ea1ab702225
 source: Local
 kind: End
 lane: Controller
+outcome: success
 ---
 
 # Commits reviewed
