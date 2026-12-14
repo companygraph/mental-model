@@ -3,6 +3,7 @@ id: 01a26e30-436a-71f6-83c8-6b738b16fac9
 source: Local
 kind: End
 lane: Owner
+outcome: success
 ---
 
 # Change wanted
