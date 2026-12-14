@@ -3,6 +3,7 @@ id: 01a26e70-0c18-7c94-b2e0-d3bc0d09968c
 source: Local
 kind: End
 lane: Planner
+outcome: success
 ---
 
 # Plan written

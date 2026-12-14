@@ -3,6 +3,7 @@ id: 01a26e6d-65b6-7c76-99cc-2d15a96a70fa
 source: Local
 kind: End
 lane: Specifier
+outcome: success
 ---
 
 # Specification written

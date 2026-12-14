@@ -3,6 +3,7 @@ id: 01a26e72-6429-7ce9-ab9e-4961b851a9e1
 source: Local
 kind: End
 lane: Writer
+outcome: success
 ---
 
 # Text reviewed

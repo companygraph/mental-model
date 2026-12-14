@@ -3,6 +3,7 @@ id: 01a26e4e-bc17-728d-bf2b-cf94c14562e5
 source: Local
 kind: End
 lane: Surveyor
+outcome: success
 ---
 
 # Overview set out

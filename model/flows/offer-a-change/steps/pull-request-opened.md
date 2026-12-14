@@ -3,6 +3,7 @@ id: 01a26e1d-697b-708e-88c0-6952d2b43491
 source: Local
 kind: End
 lane: Contributor
+outcome: success
 ---
 
 # Pull request opened

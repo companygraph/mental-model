@@ -3,6 +3,7 @@ id: 01a26e85-e943-784c-a1e5-08be23c70897
 source: Local
 kind: End
 lane: Owner
+outcome: success
 ---
 
 # Gap classified
