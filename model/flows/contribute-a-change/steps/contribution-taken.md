@@ -3,6 +3,7 @@ id: 01a26e97-2f06-7540-bf7f-1d365aa752a8
 source: Local
 kind: End
 lane: Owner
+outcome: success
 ---
 
 # Contribution taken
