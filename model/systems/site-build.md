@@ -2,7 +2,6 @@
 id: 01a12578-5da5-7cf7-acaf-ee2a84eb1308
 source: Local
 kind: Deployment
-owner: Owner
 part-of: GitHub Actions
 realizes:
   - The vocabulary on the web
@@ -20,6 +19,12 @@ environment: Production
 | GitHub | the vocabulary's repository | | Schema | HTTPS |
 | GitHub | the instance's repository | | Instance | HTTPS |
 | GitHub | the design package | | | HTTPS |
+
+## Seats
+
+| Seat | Held by |
+| --- | --- |
+| Owner | Robert Blust |
 
 ## References
 

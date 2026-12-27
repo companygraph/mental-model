@@ -2,7 +2,6 @@
 id: 01a1256e-8662-7925-9097-a884e87a2658
 source: Local
 kind: Deployment
-owner: Owner
 processor: Google Cloud
 part-of: Cloud Run
 environment: Production
@@ -23,6 +22,12 @@ environment: Production
 | Concept | Data object | Access |
 | --- | --- | --- |
 | Instance | Snapshot | reads |
+
+## Seats
+
+| Seat | Held by |
+| --- | --- |
+| Owner | Robert Blust |
 
 ## References
 

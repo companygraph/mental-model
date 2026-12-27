@@ -2,7 +2,6 @@
 id: 01a1256e-95a8-7252-a79b-d83322045bb1
 source: Local
 kind: Deployment
-owner: Owner
 processor: Google Cloud
 part-of: Cloud Run
 environment: Production
@@ -27,6 +26,12 @@ environment: Production
 | --- | --- | --- |
 | Conversation | Question log | writes |
 | Reader | Reader's month | writes |
+
+## Seats
+
+| Seat | Held by |
+| --- | --- |
+| Owner | Robert Blust |
 
 ## References
 

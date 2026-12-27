@@ -2,7 +2,6 @@
 id: 01a1b577-17b2-7aa4-a64e-05f9de923d39
 source: Local
 kind: Platform
-owner: Owner
 processor: Microsoft Azure
 serves:
   - Answering
@@ -18,6 +17,12 @@ environment: Production
 | Concept | Data object | Access |
 | --- | --- | --- |
 | Conversation | Question log | writes |
+
+## Seats
+
+| Seat | Held by |
+| --- | --- |
+| Owner | Robert Blust |
 
 ## References
 

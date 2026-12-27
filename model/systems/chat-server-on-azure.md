@@ -2,7 +2,6 @@
 id: 01a1b577-35b9-7c33-8f5b-3e50bff16675
 source: Local
 kind: Deployment
-owner: Owner
 processor: Microsoft Azure
 part-of: Azure Container Apps
 environment: Production
@@ -26,6 +25,12 @@ environment: Production
 | --- | --- | --- |
 | Conversation | Question log | writes |
 | Reader | Reader's month | writes |
+
+## Seats
+
+| Seat | Held by |
+| --- | --- |
+| Owner | Robert Blust |
 
 ## References
 
