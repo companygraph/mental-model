@@ -2,7 +2,6 @@
 id: 01a170fc-24c4-74ba-ab0f-d11cbe495b24
 source: Local
 kind: SaaS
-owner: Owner
 processor: Google Cloud
 serves:
   - Answering
@@ -25,6 +24,12 @@ serves:
 | Concept | Data object | Access |
 | --- | --- | --- |
 | Reader | Reader account | master |
+
+## Seats
+
+| Seat | Held by |
+| --- | --- |
+| Owner | Robert Blust |
 
 ## References
 

@@ -2,7 +2,6 @@
 id: 01a12591-6c04-7315-a0f3-b7e9aa9173c2
 source: Local
 kind: Platform
-owner: Owner
 processor: Google Cloud
 serves:
   - Answering
@@ -18,6 +17,12 @@ environment: Production
 | Concept | Data object | Access |
 | --- | --- | --- |
 | Conversation | Question log | master |
+
+## Seats
+
+| Seat | Held by |
+| --- | --- |
+| Owner | Robert Blust |
 
 ## References
 
